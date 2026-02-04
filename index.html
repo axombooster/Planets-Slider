@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planets</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;600;700&family=Orbitron:wght@400;500&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Starfield background -->
+    <div class="stars" id="stars"></div>
+    
+    <!-- Logo -->
+    <div class="logo">
+        <span><strong>Planets.</strong></span>
+    </div>
+    
+    <!-- Navigation dots -->
+    <div class="nav-indicator">
+        <div class="nav-dot active" data-planet="Mercury" data-index="0"></div>
+        <div class="nav-dot" data-planet="Venus" data-index="1"></div>
+        <div class="nav-dot" data-planet="Earth" data-index="2"></div>
+        <div class="nav-dot" data-planet="Mars" data-index="3"></div>
+        <div class="nav-dot" data-planet="Jupiter" data-index="4"></div>
+        <div class="nav-dot" data-planet="Saturn" data-index="5"></div>
+        <div class="nav-dot" data-planet="Uranus" data-index="6"></div>
+        <div class="nav-dot" data-planet="Neptune" data-index="7"></div>
+    </div>
+    
+    <!-- Scroll instruction -->
+    <div class="scroll-instruction">
+        <i class="fas fa-mouse scroll-icon"></i>
+        <span>Scroll to explore planets</span>
+    </div>
+    
+    <!-- Planet Sections -->
+    <section id="mercury" class="planet-section mercury">
+        <div class="planet-container">
+            <div class="planet-visual">
+                <div class="planet-glow" style="background: radial-gradient(circle, rgba(140,140,140,0.3) 0%, transparent 70%);"></div>
+                <img src="Assets/Mercury.png" alt="Mercury" class="planet-image active">
+            </div>
+            <div class="planet-info active">
+                <h1 class="planet-name">Mercury</h1>
+                <p class="planet-description">The smallest and innermost planet in the Solar System. Mercury has no natural satellites and its surface is covered in craters, similar to our Moon. Despite its proximity to the Sun, temperatures vary drastically from 430°C during the day to -180°C at night due to its thin atmosphere.</p>
+                <div class="planet-facts">
+                    <div class="fact">
+                        <div class="fact-value">4,879 km</div>
+                        <div class="fact-label">Diameter</div>
+                    </div>
+                    <div class="fact">
+                        <div class="fact-value">88 days</div>
+                        <div class="fact-label">Orbital Period</div>
+                    </div>
+                    <div class="fact">
+                        <div class="fact-value">0</div>
+                        <div class="fact-label">Moons</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="venus" class="planet-section venus">
+        <div class="planet-container">
+            <div class="planet-visual">
+                <div class="planet-glow" style="background: radial-gradient(circle, rgba(227,158,84,0.3) 0%, transparent 70%);"></div>
+                <img src="Assets/Venus.png" alt="Venus" class="planet-image">
+            </div>
+            <div class="planet-info">
+                <h1 class="planet-name">Venus</h1>
+                <p class="planet-description">The second planet from the Sun and Earth's closest planetary neighbor. Venus is similar in size and structure to Earth but has a thick, toxic atmosphere that traps heat in a runaway greenhouse effect, making it the hottest planet in our solar system with surface temperatures hot enough to melt lead.</p>
+                <div class="planet-facts">
+                    <div class="fact">
+                        <div class="fact-value">12,104 km</div>
+                        <div class="fact-label">Diameter</div>
+                    </div>
+                    <div class="fact">
+                        <div class="fact-value">225 days</div>
+                        <div class="fact-label">Orbital Period</div>
+                    </div>
+                    <div class="fact">
+                        <div class="fact-value">0</div>
+                        <div class="fact-label">Moons</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="earth" class="planet-section earth">
+        <div class="planet-container">
+            <div class="planet-visual">
+                <div class="planet-glow" style="background: radial-gradient(circle, rgba(107,147,214,0.3) 0%, transparent 70%);"></div>
+                <img src="Assets/Earth.png" alt="Earth" class="planet-image">
+            </div>
+            <div class="planet-info">
+                <h1 class="planet-name">Earth</h1>
+                <p class="planet-description">Our home planet is the only place in the universe known to harbor life. Earth is the third planet from the Sun and the fifth largest in the solar system. About 71% of Earth's surface is covered with water, mostly by oceans. The atmosphere protects life by absorbing ultraviolet solar radiation and regulating temperature.</p>
+                <div class="planet-facts">
+                    <div class="fact">
+                        <div class="fact-value">12,742 km</div>
+                        <div class="fact-label">Diameter</div>
+                    </div>
+                    <div class="fact">
+                        <div class="fact-value">365 days</div>
+                        <div class="fact-label">Orbital Period</div>
+                    </div>
+                    <div class="fact">
+                        <div class="fact-value">1</div>
+                        <div class="fact-label">Moon</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="mars" class="planet-section mars">
+        <div class="planet-container">
+            <div class="planet-visual">
+                <div class="planet-glow" style="background: radial-gradient(circle, rgba(193,68,14,0.3) 0%, transparent 70%);"></div>
+                <img src="Assets/Mars.png" alt="Mars" class="planet-image">
+            </div>
+            <div class="planet-info">
+                <h1 class="planet-name">Mars</h1>
+                <p class="planet-description">The fourth planet from the Sun, often called the 'Red Planet' due to its reddish appearance caused by iron oxide on its surface. Mars is a cold desert world with a thin atmosphere. It has polar ice caps, valleys, extinct volcanoes, and evidence that it was once much wetter and warmer, with conditions potentially suitable for life.</p>
+                <div class="planet-facts">
+                    <div class="fact">
+                        <div class="fact-value">6,779 km</div>
+                        <div class="fact-label">Diameter</div>
+                    </div>
+                    <div class="fact">
+                        <div class="fact-value">687 days</div>
+                        <div class="fact-label">Orbital Period</div>
+                    </div>
+                    <div class="fact">
+                        <div class="fact-value">2</div>
+                        <div class="fact-label">Moons</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="jupiter" class="planet-section jupiter">
+        <div class="planet-container">
+            <div class="planet-visual">
+                <div class="planet-glow" style="background: radial-gradient(circle, rgba(224,181,137,0.3) 0%, transparent 70%);"></div>
+                <img src="Assets/Jupiter.png" alt="Jupiter" class="planet-image">
+            </div>
+            <div class="planet-info">
+                <h1 class="planet-name">Jupiter</h1>
+                <p class="planet-description">The fifth planet from the Sun and the largest in our solar system. Jupiter is a gas giant with a mass more than two and a half times that of all the other planets combined. Its most famous feature is the Great Red Spot, a giant storm that has raged for at least 400 years. Jupiter has a strong magnetic field and at least 79 moons.</p>
+                <div class="planet-facts">
+                    <div class="fact">
+                        <div class="fact-value">139,820 km</div>
+                        <div class="fact-label">Diameter</div>
+                    </div>
+                    <div class="fact">
+                        <div class="fact-value">12 years</div>
+                        <div class="fact-label">Orbital Period</div>
+                    </div>
+                    <div class="fact">
+                        <div class="fact-value">79</div>
+                        <div class="fact-label">Moons</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="saturn" class="planet-section saturn">
+        <div class="planet-container">
+            <div class="planet-visual">
+                <div class="planet-glow" style="background: radial-gradient(circle, rgba(228,205,158,0.3) 0%, transparent 70%);"></div>
+                <img src="Assets/Saturn.png" alt="Saturn" class="planet-image">
+            </div>
+            <div class="planet-info">
+                <h1 class="planet-name">Saturn</h1>
+                <p class="planet-description">The sixth planet from the Sun and the second-largest in the solar system. Saturn is famous for its spectacular ring system, which is made of billions of ice particles and rocky debris. Like Jupiter, Saturn is a gas giant composed mostly of hydrogen and helium. It has at least 82 moons, with Titan being the largest.</p>
+                <div class="planet-facts">
+                    <div class="fact">
+                        <div class="fact-value">116,460 km</div>
+                        <div class="fact-label">Diameter</div>
+                    </div>
+                    <div class="fact">
+                        <div class="fact-value">29 years</div>
+                        <div class="fact-label">Orbital Period</div>
+                    </div>
+                    <div class="fact">
+                        <div class="fact-value">82</div>
+                        <div class="fact-label">Moons</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="uranus" class="planet-section uranus">
+        <div class="planet-container">
+            <div class="planet-visual">
+                <div class="planet-glow" style="background: radial-gradient(circle, rgba(209,231,231,0.3) 0%, transparent 70%);"></div>
+                <img src="Assets/Uranus.png" alt="Uranus" class="planet-image">
+            </div>
+            <div class="planet-info">
+                <h1 class="planet-name">Uranus</h1>
+                <p class="planet-description">The seventh planet from the Sun and the first to be discovered with a telescope. Uranus is an ice giant composed mostly of water, methane, and ammonia fluids above a small rocky core. It has a unique sideways rotation, with its axis tilted almost parallel to its orbital plane. Uranus has 13 known rings and 27 known moons.</p>
+                <div class="planet-facts">
+                    <div class="fact">
+                        <div class="fact-value">50,724 km</div>
+                        <div class="fact-label">Diameter</div>
+                    </div>
+                    <div class="fact">
+                        <div class="fact-value">84 years</div>
+                        <div class="fact-label">Orbital Period</div>
+                    </div>
+                    <div class="fact">
+                        <div class="fact-value">27</div>
+                        <div class="fact-label">Moons</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="neptune" class="planet-section neptune">
+        <div class="planet-container">
+            <div class="planet-visual">
+                <div class="planet-glow" style="background: radial-gradient(circle, rgba(91,91,223,0.3) 0%, transparent 70%);"></div>
+                <img src="Assets/Neptune.png" alt="Neptune" class="planet-image">
+            </div>
+            <div class="planet-info">
+                <h1 class="planet-name">Neptune</h1>
+                <p class="planet-description">The eighth and farthest known planet from the Sun in our solar system. Neptune is an ice giant, similar to Uranus, with a composition of water, methane, and ammonia over a rocky core. It has the strongest winds in the solar system, reaching speeds of up to 2,100 km/h. Neptune has 14 known moons and a faint ring system.</p>
+                <div class="planet-facts">
+                    <div class="fact">
+                        <div class="fact-value">49,244 km</div>
+                        <div class="fact-label">Diameter</div>
+                    </div>
+                    <div class="fact">
+                        <div class="fact-value">165 years</div>
+                        <div class="fact-label">Orbital Period</div>
+                    </div>
+                    <div class="fact">
+                        <div class="fact-value">14</div>
+                        <div class="fact-label">Moons</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
